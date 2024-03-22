@@ -54,6 +54,14 @@ PRODUCT_PACKAGES += \
     update_verifier \
     update_engine_sideload
 
+# Bootctrl
+PRODUCT_PACKAGES += \
+    android.hardware.boot@1.2-mtkimpl \
+    android.hardware.boot@1.2-mtkimpl.recovery
+
+PRODUCT_PACKAGES_DEBUG += \
+    bootctrl
+
 # Fastbootd
 TW_INCLUDE_FASTBOOTD := true
 
