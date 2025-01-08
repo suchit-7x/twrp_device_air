@@ -54,6 +54,12 @@ PRODUCT_PACKAGES += \
     update_verifier \
     update_engine_sideload
 
+# Fastbootd
+TW_INCLUDE_FASTBOOTD := true
+
+PRODUCT_PACKAGES += \
+    android.hardware.fastboot@1.0-impl-mock
+
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(DEVICE_PATH)
