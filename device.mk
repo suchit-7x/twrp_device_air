@@ -54,6 +54,9 @@ PRODUCT_PACKAGES += \
     update_verifier \
     update_engine_sideload
 
+# API
+PRODUCT_SHIPPING_API_LEVEL := 32
+
 # Bootctrl
 PRODUCT_PACKAGES += \
     android.hardware.boot@1.2-mtkimpl \
