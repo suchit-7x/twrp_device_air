@@ -161,7 +161,7 @@ TW_BACKUP_EXCLUSIONS := /data/fonts/files
 
 # USB OTG
 TW_EXCLUDE_DEFAULT_USB_INIT := true
-TARGET_USE_CUSTOM_LUN_FILE_PATH := /config/usb_gadget/g1/functions/mass_storage.usb0/lun.%d/file
+TARGET_USE_CUSTOM_LUN_FILE_PATH := /config/usb_gadget/g1/functions/mass_storage.0/lun.%d/file
 
 # Filesystem tools
 TW_INCLUDE_NTFS_3G := true
