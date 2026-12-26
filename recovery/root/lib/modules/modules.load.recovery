@@ -177,6 +177,7 @@ mtk-mminfra-imax.ko
 mtk-socinfo.ko
 emi.ko
 emi-mpu.ko
+mediatek-cpufreq-hw.ko
 mtk_rpmsg_mbox.ko
 mtk-mbox.ko
 mtk_tinysys_ipi.ko
